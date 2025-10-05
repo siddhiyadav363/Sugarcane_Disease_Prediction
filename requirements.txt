@@ -1,0 +1,6 @@
+langchain_google_genai
+python-dotenv
+gradio
+opencv-python
+tensorflow==2.12.0
+gdown

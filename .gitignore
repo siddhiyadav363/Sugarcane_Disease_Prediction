@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# TensorFlow / Keras
+*.h5
+*.keras
+*.ckpt
+
+# dotenv
+.env
+
+# Logs
+*.log
